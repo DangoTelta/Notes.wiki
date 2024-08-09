@@ -16,10 +16,10 @@ Take hashes offline for cracking
 * NTLMv2 = 5600
 
 
-SMB Relay
-• Forward hashes to resource/service instead of cracking
-• Responder to capture hashes and ntlmrelayx to relay
-• SMB message signing must be off 
+# SMB Relay
+* Forward hashes to resource/service instead of cracking
+* Responder to capture hashes and ntlmrelayx to relay
+* SMB message signing must be off 
 
 Change Responder.conf file
 • /usr/share/responder/Responder.conf
