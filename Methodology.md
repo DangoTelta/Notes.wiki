@@ -39,4 +39,8 @@ Find active hosts on subnet:
 
 Port Scan (with meterpreter):
 
-set auxiliary/scanner/portscan/tcp
+`set auxiliary/scanner/portscan/tcp`
+
+`set RHOSTS <IP/Range>`
+
+`set RPORT <range>`
