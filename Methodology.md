@@ -17,6 +17,12 @@ What is the subnet of the other network?
 Enumerate network:
 Pivot - Set up proxy on currently exploited machine
 
-Meterpreter Session:
+**Meterpreter Session**
 
-auotroute
+Set up routing rule:
+
+`meterpreter > run auotroute -s <subnet>/24`
+
+Confirm routing rule:
+
+`meterpreter > run auotroute -p`
