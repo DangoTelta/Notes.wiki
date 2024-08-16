@@ -59,3 +59,7 @@ background meterpreter session
 Check it is running:
 
 `netstat -antp | grep <port>`
+
+Edit proxychains.conf file if needed:
+
+`mousepad /etc/proxychains4.conf`
