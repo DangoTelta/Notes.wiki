@@ -21,7 +21,9 @@ Pivot - Set up proxy on currently exploited machine
 
 Set up routing rule:
 
-`meterpreter > run auotroute -s <subnet>/24`
+background session and set up autoroute
+
+`post/multi/manage/autoroute`
 
 Confirm routing rule:
 
