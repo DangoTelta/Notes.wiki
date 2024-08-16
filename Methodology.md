@@ -51,3 +51,11 @@ Port Scan (with meterpreter + proxychains + NMAP):
 background meterpreter session
 
 `use auxiliary/server/socks_proxy`
+
+`set SRVHOST <local host IP>`
+
+`set SRVPORT <port>`
+
+Check it is running:
+
+`netstat -antp | grep <port>`
