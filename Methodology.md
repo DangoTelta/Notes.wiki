@@ -27,6 +27,14 @@ Confirm routing rule:
 
 `meterpreter > run auotroute -p`
 
+or
+
+background meterpreter session
+
+`route`
+
 Find active hosts on subnet:
 
 `meterpreter > run post/windows/gather/arp_scanner RHOSTS=<subnet>/24`
+
+Port Scan:
