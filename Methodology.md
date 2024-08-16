@@ -37,4 +37,6 @@ Find active hosts on subnet:
 
 `meterpreter > run post/windows/gather/arp_scanner RHOSTS=<subnet>/24`
 
-Port Scan:
+Port Scan (with meterpreter):
+
+set auxiliary/scanner/portscan/tcp
