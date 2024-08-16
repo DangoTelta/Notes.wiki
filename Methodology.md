@@ -11,4 +11,9 @@ How many NICs? Connection to different network?
 
 `ipconfig`
 
+More than one NIC?
+What is the subnet of the other network?
+
+Enumerate network:
+Pivot - Set up proxy on currently exploited machine
 
