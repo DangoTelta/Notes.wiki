@@ -33,7 +33,7 @@ background meterpreter session
 
 `route`
 
-Find active hosts on subnet:
+**Find active hosts on subnet**
 
 `meterpreter > run post/windows/gather/arp_scanner RHOSTS=<subnet>/24`
 
@@ -44,3 +44,10 @@ Port Scan (with meterpreter):
 `set RHOSTS <IP/Range>`
 
 `set RPORT <range>`
+
+
+Port Scan (with meterpreter + proxychains + NMAP):
+
+background meterpreter session
+
+`use auxiliary/server/socks_proxy`
