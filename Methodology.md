@@ -26,3 +26,7 @@ Set up routing rule:
 Confirm routing rule:
 
 `meterpreter > run auotroute -p`
+
+Find active hosts on subnet:
+
+`meterpreter > run post/windows/gather/arp_scanner RHOSTS=<subnet>/24`
