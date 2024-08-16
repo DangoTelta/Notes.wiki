@@ -63,3 +63,7 @@ Check it is running:
 Edit proxychains.conf file if needed:
 
 `mousepad /etc/proxychains4.conf`
+
+Scan subnet utilising proxychains and NMAP:
+
+`proxychains4 nmap -A <IP/Range>`
