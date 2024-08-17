@@ -68,4 +68,6 @@ Edit proxychains.conf file if needed:
 
 Scan subnet utilising proxychains and NMAP:
 
-`proxychains4 nmap -A <IP/Range>`
+* Can only perform TCP scan, No ping
+
+`sudo proxychains4 nmap -sT -Pn <IP/Range>`
