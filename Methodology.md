@@ -54,7 +54,7 @@ background meterpreter session
 
 `use auxiliary/server/socks_proxy`
 
-`set SRVHOST <local host IP>`
+SRVHOST leave as 0.0.0.0
 
 `set SRVPORT <port>`
 
